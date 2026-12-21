@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+broiler_batches.json
+*.broken.json
+*.tmp
+.venv/
